@@ -1,28 +1,24 @@
 body {
     background-color: #4169E1;
     color: white;
-    font-family: cursive, sans-serif;
+    font-family: sans-serif;
     text-align: center;
 }
 
 h1 {
     color: #ffffff;
     font-size: 50px;
-    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.5);
 }
 
 h2 {
     color: #f0f8ff;
     margin-top: 40px;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
 }
 
 iframe {
     width: 90%;
     max-width: 560px;
     height: 315px;
-    margin: 15px;
+    margin: 10px;
     border-radius: 12px;
-    border: 3px solid #ffffff;
-    box-shadow: 0px 0px 15px rgba(255, 255, 255, 0.7);
 }
